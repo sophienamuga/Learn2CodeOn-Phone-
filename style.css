@@ -1,0 +1,125 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    color: #222;
+    padding-top: 80px; /* space for fixed navbar */
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 20px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 9999;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Mobile icon */
+.menu-icon {
+    font-size: 25px;
+    cursor: pointer;
+    display: block;
+}
+
+/* Desktop menu (hidden on phone) */
+.desktop-menu {
+    display: none;
+}
+
+.desktop-menu a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+}
+
+/* ===== MOBILE MENU ===== */
+.mobile-menu {
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    display: none;
+    flex-direction: column;
+    padding: 20px;
+    gap: 18px;
+    z-index: 99999;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+.mobile-menu a {
+    text-decoration: none;
+    color: #222;
+    font-size: 18px;
+    padding: 8px 0;
+}
+
+/* ===== HERO ===== */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: red;
+    color: #fff;
+    padding: 12px 20px;
+    display: inline-block;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* ===== SERVICES ===== */
+.services {
+    padding: 40px 20px;
+}
+
+.services h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background: #fff;
+}
